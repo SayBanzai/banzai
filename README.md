@@ -83,6 +83,23 @@ We filmed ten spoken tasks in one take, with nothing taught beforehand. **Nine o
 
 <sub>December 21, 2026. Five of the ten are shown. <a href="https://saybanzai.com/how-banzai-works">More about how it works</a> · <a href="https://saybanzai.com/vs/openai-skydive">Banzai and OpenAI Skydive, side by side</a></sub>
 
+## Looking for an OpenAI Skydive alternative?
+
+ChatGPT Plus has Skydive until **January 2, 2027**. After that it takes ChatGPT Pro, from $100 a month, or a Business Premium seat. Here is how the two compare on a Mac:
+
+| | Banzai | OpenAI Skydive |
+|---|---|---|
+| **Doing a taught job again** | Replays on your Mac for 0 tokens | ChatGPT's separate Record & Replay has the AI work through it again |
+| **Agents on one job** | Up to 16 on Max, each with its own cursor | Its guide describes one task at a time |
+| **Before Send, Pay and Delete** | Waits for your click | Pauses a few seconds before some actions, such as sending |
+| **What uses up your plan** | Finished jobs | Time, including silent listening |
+| **Windows** | No | Yes |
+| **Lowest paid plan** | $99 a month | $100 a month, with the rest of ChatGPT Pro |
+
+If you already pay for ChatGPT Pro or use Windows, Skydive is the better pick. [Full comparison with sources](https://saybanzai.com/vs/openai-skydive) · [Skydive price and limits](https://saybanzai.com/openai-skydive-price) · [Free and open-source alternatives](https://saybanzai.com/openai-skydive-alternatives)
+
+<sub>Checked against OpenAI's own pages on December 27, 2026. Banzai is independent. OpenAI does not endorse or sponsor it.</sub>
+
 ## Get it
 
 You need a Mac with Apple silicon.
@@ -90,10 +107,10 @@ You need a Mac with Apple silicon.
 | | Trial | Pro | Max |
 |---|---|---|---|
 | **Price** | $0, no card | $99 a month | $199 a month |
-| **Jobs** | 15, or 7 days | 1,000 a month | 2,000 a month |
+| **Jobs** | 15, no time limit | 1,000 a month | 2,000 a month |
 | **Hands at once** | 4 | 8 | 16 |
 
-A job is one thing you ask for, start to finish. Each agent in a team counts as one. Questions, failed jobs and replays are free. There are no overage charges: when your jobs run out, Banzai pauses. Very heavy use can reach a limit sooner. Tax is extra.
+A job is one thing you ask for, start to finish. Each agent in a team counts as one. Questions, failed jobs and replays are free. There are no overage charges: when your jobs run out, Banzai pauses. On Pro and Max you can add 200 jobs for $20. Very heavy use can reach a limit sooner. Tax is extra.
 
 ### [Download Banzai →](https://saybanzai.com/download)
 
