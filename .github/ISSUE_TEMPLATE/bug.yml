@@ -1,0 +1,23 @@
+name: Something went wrong
+description: Banzai did the wrong thing, or nothing at all.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out names, emails, passwords and private screenshots.
+  - type: textarea
+    id: said
+    attributes:
+      label: What did you ask Banzai to do?
+      description: The words you said or typed, and the app you were in.
+    validations: { required: true }
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+    validations: { required: true }
+  - type: input
+    id: versions
+    attributes:
+      label: Banzai version, macOS version and Mac
+      placeholder: Banzai 1.0, macOS 26.6, MacBook Air M4

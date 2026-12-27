@@ -1,0 +1,14 @@
+name: I wish Banzai could
+description: A job, an app or a feature you want.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: wish
+    attributes:
+      label: What would you like to say to Banzai, and what should happen?
+      placeholder: '"Banzai, book my usual haircut." It finds a free time and asks me before it books.'
+    validations: { required: true }
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
